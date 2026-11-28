@@ -11,7 +11,6 @@ dependencies = [
     "numpy>=2.4.4",
     "pandas-datareader>=0.10.0",
     "pandas>=2.3.3",
-    "signalplot>=0.1",
 ]
 
 [tool.uv]
