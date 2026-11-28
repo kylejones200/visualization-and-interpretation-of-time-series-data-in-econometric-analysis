@@ -4,14 +4,16 @@
 
 # Set Global Matplotlib Style
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import signalplot
 from matplotlib.ticker import FuncFormatter
 from pandas_datareader import data as web
 
-signalplot.apply(font_family="serif")
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
+
 
 
 # Function to Set Plot Style
